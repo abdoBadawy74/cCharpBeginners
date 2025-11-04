@@ -1,0 +1,14 @@
+E:\projects\c#\TaskTracker\TaskTracker\bin\Debug\net8.0\TaskTracker.exe
+E:\projects\c#\TaskTracker\TaskTracker\bin\Debug\net8.0\TaskTracker.deps.json
+E:\projects\c#\TaskTracker\TaskTracker\bin\Debug\net8.0\TaskTracker.runtimeconfig.json
+E:\projects\c#\TaskTracker\TaskTracker\bin\Debug\net8.0\TaskTracker.dll
+E:\projects\c#\TaskTracker\TaskTracker\bin\Debug\net8.0\TaskTracker.pdb
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.GeneratedMSBuildEditorConfig.editorconfig
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.AssemblyInfoInputs.cache
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.AssemblyInfo.cs
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.csproj.CoreCompileInputs.cache
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.dll
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\refint\TaskTracker.dll
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.pdb
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\TaskTracker.genruntimeconfig.cache
+E:\projects\c#\TaskTracker\TaskTracker\obj\Debug\net8.0\ref\TaskTracker.dll
